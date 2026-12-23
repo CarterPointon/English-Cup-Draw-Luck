@@ -6,6 +6,14 @@ Which English clubs have had the kindest and harshest cup draws since 2010?
 
 The repo also scores live draws: the FA Cup Round 3 draw (Dec 7, 2026) and the EFL Cup semi-final draw (Dec 17, 2026).
 
+## Results
+
+![Average draw luck leaderboard](leaderboard.png)
+
+![FA Cup Round 3 draw](fa_cup_r3_schedule.png)
+
+![EFL Cup semi-finals](efl_cup_semis_schedule.png)
+
 ## Run order
 
 1. `Model.ipynb` fits the chance-of-advancing model and writes the luck CSVs (`luck_premier_league.csv`, `luck_all_england.csv`, `luck_fa_cup_r3.csv`, `luck_league_cup_semis.csv`, `luck_by_draw.csv`).
