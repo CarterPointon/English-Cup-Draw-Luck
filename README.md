@@ -19,7 +19,8 @@ The repo also scores live draws: the FA Cup Round 3 draw (Dec 7, 2026) and the E
 1. `Model.ipynb` fits the chance-of-advancing model and writes the luck CSVs (`luck_premier_league.csv`, `luck_all_england.csv`, `luck_fa_cup_r3.csv`, `luck_league_cup_semis.csv`, `luck_by_draw.csv`).
 2. `Visualizations.ipynb` downloads the club crests and draws the leaderboard and the two schedule graphics.
 
-Before running, set `FOLDER` in the first cell of both notebooks to your project folder (the one holding the data CSVs). The visualisation notebook also sets a `User-Agent` for Wikimedia downloads: put your own contact email there, because Wikimedia blocks anonymous or fake agents.
+Before running, set `FOLDER` in the first cell of both notebooks to your project folder (the one holding the data CSVs: Cup_Results.csv, League_Results_Rankings.csv, Club_Logos_Colours.csv). 
+The visualisation notebook also sets a `User-Agent` for Wikimedia downloads: put your own contact email there, because Wikimedia blocks anonymous or fake agents.
 
 ```
 pip install -r requirements.txt
