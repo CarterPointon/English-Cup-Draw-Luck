@@ -1,0 +1,7 @@
+# downloaded crest images (third-party, not redistributed)
+logo_cache/
+# python / jupyter
+.ipynb_checkpoints/
+__pycache__/
+# local outputs you may not want in git (remove a line to commit that chart)
+*.png
